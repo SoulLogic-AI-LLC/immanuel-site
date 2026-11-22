@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://immanuel.chat/sitemap.xml
