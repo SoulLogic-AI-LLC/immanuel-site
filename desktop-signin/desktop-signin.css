@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light;
+  background: #F5F6F8;
+  color: #111827;
+}
+
+body.desktop-signin {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.desktop-signin main {
+  width: min(100%, 30rem);
+  box-sizing: border-box;
+  padding: clamp(1.25rem, 6vw, 2.5rem);
+  border: 1px solid #E5E7EB;
+  border-radius: 1.25rem;
+  background: #FFFFFF;
+}
+
+.desktop-signin .app-icon {
+  display: block;
+  border-radius: .875rem;
+}
+
+.desktop-signin h1 {
+  margin: 1rem 0 .5rem;
+  font-size: clamp(1.5rem, 6vw, 2rem);
+}
+
+.desktop-signin p {
+  margin: 0 0 1.25rem;
+  color: #525866;
+}
+
+.desktop-signin #signin-status {
+  margin: 0;
+}
+
+.desktop-signin .buttons:not([hidden]) + #signin-status:not(:empty) {
+  margin-top: 1rem;
+}
+
+.desktop-signin button {
+  min-height: 44px;
+  border: 1px solid #8C5A2B;
+  border-radius: .625rem;
+  background: #FFFFFF;
+  color: #8C5A2B;
+  text-align: center;
+  cursor: pointer;
+}
+
+.desktop-signin button[data-preferred] {
+  background: #8C5A2B;
+  color: #FFFFFF;
+}
+
+.desktop-signin button:disabled {
+  background: #F5F6F8;
+  border-color: #D1D5DB;
+  color: #525866;
+  cursor: default;
+}
+
+.desktop-signin button:focus-visible {
+  outline-color: #8C5A2B;
+}

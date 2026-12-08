@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Sign in to Immanuel Desktop</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="./desktop-signin.css">
+  <script defer src="./desktop-signin-config.js"></script>
+  <script defer src="./auth-adapter.js"></script>
+  <script type="module" src="./desktop-signin.js"></script>
+</head>
+<body class="desktop-signin">
+  <main aria-labelledby="signin-title">
+    <img class="app-icon" src="../assets/imma-avatar-minimal.png" width="56" height="56" alt="">
+    <h1 id="signin-title" data-signin-copy="title">Sign in to Immanuel Desktop</h1>
+    <p data-signin-copy="intro">Choose the account you use with Immanuel.</p>
+    <div id="providers" class="buttons" hidden>
+      <button type="button" data-provider="apple" data-signin-copy="apple" disabled>Continue with Apple</button>
+      <button type="button" data-provider="google" data-signin-copy="google" disabled>Continue with Google</button>
+    </div>
+    <p id="signin-status" role="status">Checking your sign-in request…</p>
+    <noscript>Enable JavaScript, then start sign-in again from Immanuel Desktop.</noscript>
+  </main>
+</body>
+</html>
